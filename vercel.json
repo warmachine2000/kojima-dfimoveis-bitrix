@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/dfimoveis",
+      "destination": "https://kojima-dfimoveis-deals.vercel.app/api/dfimoveis"
+    }
+  ]
+}
